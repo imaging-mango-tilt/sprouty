@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Sprouty is a commercial garden/plant-tracking app (Flutter, Android first; iOS possibly later). Full requirements, domain model and MVP scope: [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md). Current state and next steps: [docs/PROGRESS.md](docs/PROGRESS.md) — read it at the start of every session.
+Sprouty is a commercial garden/plant-tracking app (Flutter, Android first; iOS possibly later). Full requirements and architecture: [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md). Detailed V1 feature spec (F1–F16, what is V1 / model-only / later): [docs/FEATURES.md](docs/FEATURES.md). Current state and next steps: [docs/PROGRESS.md](docs/PROGRESS.md) — read it at the start of every session.
 
 Android package / applicationId: `de.sprouty.app` (permanent once published). Flutter SDK lives at `C:\Users\timod\dev\flutter` (stable, pinned to the same version in CI).
 

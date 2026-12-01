@@ -5,7 +5,8 @@ Newest entries on top. Updated after every work step.
 ## Next step
 
 1. Owner connects the Android test phone via USB with USB debugging enabled; check with `adb devices`.
-2. Design the data model (Drift schema) for the MVP domain: locations, species, plants/groups, materials + inventory, events, harvests, reminders, labels.
+2. Design the data model (Drift schema) based on `docs/FEATURES.md`: draft with ER diagram for review first, then implementation.
+3. Design step (navigation, screens, mockups) — navigation explicitly to be discussed in detail.
 
 ## Open questions
 
@@ -15,6 +16,12 @@ Newest entries on top. Updated after every work step.
 - Monetization model (later)
 
 ## Log
+
+### 2026-12-01 – Feature specification
+- Collected further feature ideas and classified them (V1 / model-only / later).
+- New for V1: season planning/to-dos, wish list + calendar of own plans, companion planting, simple propagation (parent plant), pests & diseases, scan quick actions, batch actions, photo time-lapse, overwintering.
+- Later: home-screen widget, vacation plan sharing, cost analysis (price fields already in model), reports/export.
+- Specified all V1 features in detail → `docs/FEATURES.md` (F1–F16).
 
 ### 2026-12-01 – GitHub & CI
 - Initial commit `52ec171` pushed to private repo https://github.com/imaging-mango-tilt/sprouty (branch `main`).

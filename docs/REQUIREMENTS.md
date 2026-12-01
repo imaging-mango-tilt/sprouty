@@ -47,7 +47,7 @@ Origin: pot labels fell off; plants could only be identified by phenotype, and i
 
 ## 5. MVP scope (version 1.0)
 
-All of the following are in the first release:
+Detailed, binding feature specification: **[FEATURES.md](FEATURES.md)** (F1–F16). Overview:
 
 1. **Inventory & history** – locations, plants (individual/group), materials library with inventory, complete event timeline per plant.
 2. **Reminders** – intervals suggested from species data, adjustable per plant; local notifications.
