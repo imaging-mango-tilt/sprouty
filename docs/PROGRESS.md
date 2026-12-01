@@ -4,9 +4,8 @@ Newest entries on top. Updated after every work step.
 
 ## Next step
 
-1. Initial commit + GitHub remote (private repo) so CI runs.
-2. Owner connects the Android test phone via USB with USB debugging enabled; check with `adb devices`.
-3. Design the data model (Drift schema) for the MVP domain: locations, species, plants/groups, materials + inventory, events, harvests, reminders, labels.
+1. Owner connects the Android test phone via USB with USB debugging enabled; check with `adb devices`.
+2. Design the data model (Drift schema) for the MVP domain: locations, species, plants/groups, materials + inventory, events, harvests, reminders, labels.
 
 ## Open questions
 
@@ -16,6 +15,11 @@ Newest entries on top. Updated after every work step.
 - Monetization model (later)
 
 ## Log
+
+### 2026-12-01 – GitHub & CI
+- Initial commit `52ec171` pushed to private repo https://github.com/imaging-mango-tilt/sprouty (branch `main`).
+- This repo authenticates as GitHub user `imaging-mango-tilt` via repo-local `credential.https://github.com.username`; other repos on this machine keep the global account.
+- First CI run (#1) passed in 2m 6s: code generation, format check, analyze, tests.
 
 ### 2026-12-01 – Project scaffold
 - Flutter project created (Android only for now; iOS can be added with `flutter create --platforms ios .`).

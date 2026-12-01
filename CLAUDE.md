@@ -14,6 +14,7 @@ Android package / applicationId: `de.sprouty.app` (permanent once published). Fl
 - **Always ask** when anything is unclear or an instruction is imprecise — do not guess or silently pick a direction.
 - Talk to the owner in **German**. Code, comments, identifiers, commit messages and docs are in **English**.
 - Decisions recorded in REQUIREMENTS.md are settled; changing them needs the owner's agreement.
+- **Always apply current best practice** to code, folder structure and every other technical aspect (architecture, testing, security, performance, accessibility, build/CI, dependencies). Reference points: [Effective Dart](https://dart.dev/effective-dart), Flutter's [app architecture guide](https://docs.flutter.dev/app-architecture), official Android/Play guidelines. Do not take shortcuts for speed; if a deviation is unavoidable, explain why and get the owner's OK. Where several best practices compete (e.g. state management approach), present the options with a recommendation and let the owner decide.
 
 ## Commands
 
