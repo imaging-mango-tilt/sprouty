@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sprouty",
+  "@appTitle": {
+    "description": "Application name shown in the app bar and task switcher."
+  },
+  "homeWelcome": "Welcome to Sprouty",
+  "@homeWelcome": {
+    "description": "Placeholder headline on the home screen until real features exist."
+  }
+}
